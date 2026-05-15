@@ -21,7 +21,7 @@ services:
       - key: LOG_LEVEL
         value: INFO
       - key: SOLANA_RPC_URL
-        value: https://api.mainnet-beta.solana.com
+        value: https://api.devnet.solana.com
       - key: PIN_PEPPER
         generateValue: true
       - key: CLAIM_LINK_SECRET
